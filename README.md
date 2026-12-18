@@ -12,6 +12,10 @@
 - 🤖 Since 2026, most of the code I land in Get on Board is written by agents. I run a fork of OpenAI's Symphony against the repo, and my job is the `WORKFLOW.md` they follow, the skills they use, and the review before anything ships. When a PR is bad, the fix is usually a missing sentence in the docs.
 - ☸️ Also this year: moved Get on Board from Heroku to our own K8S cluster.
 
+### 🤓 Interesting learnings
+1. [Hardening a host for autonomous coding agents](https://gist.github.com/j4rs/850594d5c4b8020fa28e7dc83e46425b)
+1. [Isolating untrusted file decoding in a Rails app on Kubernetes](https://gist.github.com/j4rs/f9637dc7fb0fb2b14b0b8bc9decddf4a)
+
 ### 📌 Things I've built or forked
 
 | Project | What it does | Stack |
